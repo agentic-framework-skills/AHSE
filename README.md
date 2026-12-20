@@ -27,6 +27,25 @@ diagram (ASCII/Markdown), 5W2H summary, and a deployment roadmap.
 
 ---
 
+## Architecture diagram
+
+```text
+ WHAT / INIT  (full HW/SW product context)
+        │
+        ▼
+ ┌──────────────────────────────────────────────────────────────┐
+ │ STAGE-100…700  hardware + software synthesis                 │
+ │  need → matrix → vision → HW/SW architecture → hypotheses    │
+ └──────────────────────────────────────────────────────────────┘
+        │
+        ▼
+ Complete blueprint: real BOM · firmware · edge AI · cloud API · UI/UX
+        │
+   STAGE-999: SUCCESS_DELIVERY   /   BURNOUT-000: VIABILITY_COLLAPSE
+```
+
+---
+
 ## Requirements
 
 - Any agent capable of loading a system prompt (or the `skills` CLI).
